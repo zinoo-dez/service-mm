@@ -1,0 +1,9 @@
+{
+  "name": "ProService MM - Home Services App",
+  "description": "A comprehensive service booking platform connecting users with skilled professionals for home maintenance, cleaning, and repairs. Features AI-powered problem diagnosis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
